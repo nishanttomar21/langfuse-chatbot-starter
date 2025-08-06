@@ -37,8 +37,8 @@ H --> I["User checks Langfuse dashboard"]
 
 1. **Clone the repository:**
    ```bash
-   git clone <repo-url>
-   cd Langfuse Chatbot Starter
+   git clone https://github.com/nishanttomar21/langfuse-chatbot-starter.git
+   cd langfuse-chatbot-starter
    ```
 
 2. **Install dependencies:**
